@@ -1,0 +1,38 @@
+# TL-7DR3600 F-08 CNNVD 报送材料 — 文件清单与校验值
+# 生成时间: 2026-12-16
+# 格式: SHA256    Size(bytes)    RelativePath
+
+08ec5a8f26380e101e2b7abc2c44330518b703c3fc09dc9a2258142e86e2e33d    4555585    01_漏洞报告/TL-7DR3600_F08_安全漏洞报告.docx
+0f4128f3d3227c9377b2a0afc386504d9a2b2403e49e768de338ea7ac5feb3db    7177128    02_待测试程序_固件/dms_原版提取_md5_c7b9c5baa31ea870455dc67383efff7f
+a13700050b5f646fbc7ffdde12009d8e1c3266dee5d60e52af137dd480a7c1b3    39715328    02_待测试程序_固件/TL-7DR3600 V2.0_1.0.6_Build_20260701_Rel.37532.bin
+d0f7ee6e95766b0a2eaae26b2c84020f7e032a00073ac686eb462bd8f11376c9    3380    03_PoC与EXP/poc_F08.py
+41584bc585c7456313735f9576419672a39dc06d5c03f2e5b18df700653ffb07    3612    03_PoC与EXP/README_PoC.md
+a556e36d0445ec8cbd0b78ff5963bfae6361dc28ae7d95ff872cab2c234a91e6    6940    04_复现与验证证据/mining_F08.json
+2e1c44cfc182f23111c7f99d7c0c812c37310e7cf47317572c8597197904d80e    38222    04_复现与验证证据/phase1_static_dynamic.md
+0e2c158bdf5d3d39e427ad94b3f588659b7bc1a720b4586c3dd94aa25385cd9c    1427    04_复现与验证证据/static_decompile/ate.c
+c93ee8f01290d46e5caddc5c545368a78d9ece227be53ef7328e588079a3e0e7    4954    04_复现与验证证据/static_decompile/ateinit.c
+b361b2204f385506c3bd1dafde3c37424d9b7889f959d8a3fe2b322b981148ca    888    04_复现与验证证据/static_decompile/ateport.c
+94f36dd8e61a73780fbb4c26c590a54ff160865e857a83cecf437578b45e691e    27000    04_复现与验证证据/static_decompile/d13.c
+c1d8cae40df766a6bff8423bb3b694fa782667e0160a5204f195b8e967845a2e    3402    04_复现与验证证据/verify_F08.json
+26c19230b3ff17f699edff4c6911a71b1ee6d90b298ba4abe9d818af1cf786f7    5767    04_复现与验证证据/证据摘要.md
+a49ddf72162678a4943235277782972472857dc06cc7addb5d57100c677e84e0    906    05_复现环境与脚本/chk_exec_env.sh
+94d73cd9c1c993b854c01fb20e89ea9a8aef16399d6cdcff3212a8b33d7591ae    841    05_复现环境与脚本/chk_patch_state.sh
+abef6a04d7e546881c81a44977d6ee5fc6969af37c62cab3e2a04c2ec6f03d05    1797    05_复现环境与脚本/control_f08c.sh
+2fd3d5aaec8b3c5d0f4814ad90b1d6d8133a6e9fb698eb7f591fbd10f47a73fe    1709    05_复现环境与脚本/demo_F08.sh
+b2f26ae5771dce11d5d17f7588f80e35ada44026f5eb02a7db8a3357794c51d7    470    05_复现环境与脚本/p_ate3.py
+d765d1fb2cda04580683937ec5b97558d4fa33338400b0c695a530ecb15e96d9    4510    05_复现环境与脚本/README_脚本说明.md
+a3c378c8f45d50702192f0c64cd3188168819052e59e91e5660dfb324607d2c0    1028    05_复现环境与脚本/restart_ate.sh
+c3107419905a693ad12d6217080e600704276a88b4d28fec9679e0a4dd43c6e7    1109    05_复现环境与脚本/restart_clean.sh
+74b30a6edc5fc0d4ef1abd00265a6c3495c316f7e57335f699d9ecfab888a647    405    05_复现环境与脚本/test_pristine_demo.sh
+50b7fd379d544fe20255545f95ce8faee2f83b193f0db40268c8ffe7f85b5471    916    05_复现环境与脚本/timing_ate.py
+593bc58e565b223f7667543df31c937df06fd09e5ccbd190ae60e35cdbc92c46    271    05_复现环境与脚本/verify_ate3.sh
+7bf917fda57cda8d208348712a6b182479e966f8d64d740025d846d942c2e282    6958    06_复现录屏/F08_录屏步骤.md
+08eefde33803869206ec540bad8b22e3a3420a11156d07ebdb167d50a1ed6f55    1545    06_复现录屏/README_录屏待补.md
+fdc2be64e43c2768b2fdac61b2f86a37fdac1a895398525e5874fcccb3691561    8336    CNNVD漏洞报送信息.md
+e0b1f64b56ca220c3c02a79c0f840876ddcc6384a14bf6539dff635954f4f329    6120    README_提交说明.md
+
+# 关键校验值:
+固件 MD5    fff9c786ea73fa73218e6b5d98005242    TL-7DR3600 V2.0_1.0.6_Build_20260701_Rel.37532.bin
+固件 SHA256 a13700050b5f646fbc7ffdde12009d8e1c3266dee5d60e52af137dd480a7c1b3    TL-7DR3600 V2.0_1.0.6_Build_20260701_Rel.37532.bin
+dms  MD5    c7b9c5baa31ea870455dc67383efff7f    /bin/dms (原版, 来自固件 rootfs)
+docx SHA256 08ec5a8f26380e101e2b7abc2c44330518b703c3fc09dc9a2258142e86e2e33d    TL-7DR3600_F08_安全漏洞报告.docx
